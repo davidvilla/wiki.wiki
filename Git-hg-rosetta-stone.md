@@ -1,7 +1,6 @@
 **Clone from: https://github.com/sympy/sympy/wiki/Git-hg-rosetta-stone**
 
-The sympy git server is at https://github.com/sympy/sympy . The main Sympy repository may be cloned with <code>git clone 
-git://github.com/sympy/sympy.git</code>.
+The sympy git server is at https://github.com/sympy/sympy . The main Sympy repository may be cloned with <code>git clone git://github.com/sympy/sympy.git</code>.
 
 The first and the most important thing is that you should understand that git is '''different'''. For example it uses staging area (so called index) for iteratively preparing commits. This and other great and unique features of git make it the preference of many developers, so go read its documentation!
 
@@ -308,4 +307,3 @@ You can now list them with "git branch -r", or examine them with "git log ondrej
 <pre lang="bash">
 $ git checkout -b mpmath5 ondrej/mpmath5
 </pre>
-
